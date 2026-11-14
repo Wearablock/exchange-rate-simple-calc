@@ -1,0 +1,2 @@
+json_key_file(File.expand_path("~/.google-play/play-store-key.json"))
+package_name("com.wearablock.exchange_rate_simple_calc")
